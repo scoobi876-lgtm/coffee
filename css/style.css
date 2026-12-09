@@ -1,0 +1,170 @@
+body {
+    font-family: 'Arial Narrow', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3 {
+    text-align: center;
+    color: #6f4d43;
+}
+
+p {
+    line-height: 2;
+}
+
+#menu {
+    list-style-type: none;
+    background: #4b3832;
+    margin: 0;
+    padding: 10px 0;
+    text-align: center;
+}
+
+#menu li {
+    display: inline-block;
+}
+
+#menu li a {
+    padding: 14px 16px;
+    text-decoration: none;
+    color: #bbaaa1;
+    font-weight: bold;
+    display: block;
+}
+
+#presentation {
+    background-image: url(../images/index-header-bg.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+#presentation p {
+    padding: 200px 0;
+    margin: 0;
+    text-align: center;
+    color: #fff7ce;
+    line-height: 2;
+    font-size: 600%;
+    font-family: fantasy;
+}
+
+footer {
+    padding: 25px 0;
+    background: #423e3e;
+    color: #827164;
+    text-align: center;
+}
+
+.bg_blue {
+    padding: 50px;
+    background: #66c6d0;
+}
+
+.white_wrapper {
+    padding: 20px;
+    border: 1px solid black;
+    width: 70%;
+    margin: 0 auto;
+    background: #ffffff;
+}
+
+form button {
+    background: #4b3832;
+    color: #ffffff;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-family: 'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+    transition: background 0.3s ease;
+}
+
+#menu li a:hover {
+    background: #6f4d43;
+    color: #fff7ce;
+}
+
+#menu li a:active {
+    background: #2e211c;
+}
+
+#menu li a:visited {
+    color: #bbaaa1;
+}
+
+form button:hover {
+    background: #6f4d43;
+}
+
+form button:active {
+    background: #2e211c;
+}
+
+form input[type="text"]:focus,
+form input[type="password"]:focus,
+textarea:focus {
+    outline: none;
+    border: 2px solid #8a674d;
+    box-shadow: 0 0 5px rgba(138, 103, 77, 0.5);
+}
+
+#menu, footer, .bg_blue, .white_wrapper, #presentation {
+    width: 100%;              
+    margin: 0 auto;
+    border-radius: 12px;
+}
+
+form input[type="text"],
+form input[type="password"],
+textarea, img {
+    border-radius: 8px;
+}
+
+@media (max-width: 700px) {
+    #menu {
+        padding: 10px 0;
+    }
+    #menu li {
+        display: block;
+        text-align: center;
+    }
+    #menu li a {
+        display: block;
+        padding: 12px 16px;
+    }
+
+    #presentation p {
+        padding: 100px 10px;
+        font-size: 200%;
+    }
+
+    .bg_blue {
+        padding: 15px;
+    }
+    .white_wrapper {
+        width: 90%;
+        padding: 15px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    td {
+        padding: 6px;
+    }
+
+    form button,
+    form input[type="submit"] {
+        padding: 12px 20px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    textarea,
+    form input[type="text"],
+    form input[type="password"] {
+        max-width: 100%;
+    }
+}
